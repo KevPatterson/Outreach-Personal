@@ -1,4 +1,15 @@
-# OutreachPersonal
+<div align="center">
+
+# ✉️ OutreachPersonal
+
+[![Next.js](https://img.shields.io/badge/Next.js-14-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+[![Vercel](https://img.shields.io/badge/Despliegue-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+
+**Agente personal de prospección B2B con revisión manual de mensajes, envío controlado y lectura de respuestas.**
+
+</div>
 
 Agente de prospección B2B por correo, **personal y gratuito**, de un solo usuario.
 6 pasos (de analizar tu empresa a redactar correos personalizados), envío controlado
